@@ -1,74 +1,409 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Meheraj Khatri | Software Engineer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meheraj Khatri | Software Engineering & AI Systems</title>
+
+    <meta name="description"
+        content="Meheraj Khatri, Computer Science Honors senior at Kent State University specializing in software engineering, AI systems, and LLM inference research.">
+
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <script src="main.js" defer></script>
 </head>
+
 <body>
+
     <nav>
         <div class="container nav-content">
-            <a href="index.html" class="logo">MK</a>
+
+            <a href="index.html" class="logo">
+                MK<span>.</span>
+            </a>
+
             <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
                 <li><a href="experience.html">Experience</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="education.html">Education</a></li>
             </ul>
+
         </div>
     </nav>
 
-    <main class="container" style="padding-top: 2rem;">
-        
+    <main class="container">
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <div class="availability">
+                <span class="status-dot"></span>
+                Seeking Summer 2027 Internships
+            </div>
+
+            <p class="terminal-text">
+                &gt; Hello, I'm
+            </p>
+
+            <h1>Meheraj Khatri<span class="accent">.</span></h1>
+
+            <h2 class="hero-subtitle">
+                Software Engineering & AI Systems
+            </h2>
+
+            <p class="hero-description">
+                I'm a Computer Science Honors senior at
+                <strong>Kent State University</strong> and a
+                two-time undergraduate research fellow.
+            </p>
+
+            <p class="hero-description">
+                I build software, experiment with self-hosted
+                infrastructure, and research how large language models
+                use GPU memory.
+            </p>
+
+            <div class="hero-meta">
+
+                <span>Kent, Ohio</span>
+                <span>From Nepal</span>
+                <span>Graduating December 2027</span>
+
+            </div>
+
+            <div class="button-group">
+
+                <a href="projects.html" class="btn btn-primary">
+                    Explore Projects ↗
+                </a>
+
+                <a href="experience.html" class="btn">
+                    Experience
+                </a>
+
+                <a href="#contact" class="btn">
+                    Get in Touch
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- HIGHLIGHTS -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <h3>2×</h3>
+                <p>SURE Research Fellow</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>4×</h3>
+                <p>Dean's List</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>2027</h3>
+                <p>Expected Graduation</p>
+            </div>
+
+        </section>
+
+        <!-- RESEARCH -->
+
         <section>
-            <h2 class="section-title">// IDENTITY_MATRIX</h2>
-            <div class="card">
-                <p style="font-family: 'Fira Code'; color: var(--primary); margin-bottom: 1rem;">&gt; Initializing systems...</p>
-                <h1 style="font-size: 2.5rem; line-height: 1.2; margin-bottom: 1.5rem;">
-                    Software Engineer &amp; <br><span style="color: var(--primary)">Systems Specialist</span>
-                </h1>
-                <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 1.5rem;">
-                    Computer Science student at <strong>Kent State University</strong>.
-                    Passionate about building efficient, scalable software and exploring the intersection of technology and creativity.
-                    Actively seeking <strong>research opportunities, internships, co-op roles, and other hands-on experiences</strong> to apply my skills and contribute to meaningful projects.
+
+            <h2 class="section-title">
+                // CURRENT_RESEARCH
+            </h2>
+
+            <article class="card featured-card">
+
+                <div class="card-header">
+
+                    <span class="category">
+                        SENIOR HONORS THESIS
+                    </span>
+
+                    <span class="status-badge">
+                        IN PROGRESS
+                    </span>
+
+                </div>
+
+                <h3>
+                    Optimizing Large Language Model Inference
+                </h3>
+
+                <p>
+                    How much GPU memory can we save by changing
+                    the way language models store attention states?
                 </p>
 
-                <div style="margin-bottom: 2rem;">
-                    <span class="tech-tag" style="color: var(--primary); background: rgba(99, 102, 241, 0.1); border-color: var(--primary);">// Located in : Kent, OH</span>
-                    <span class="tech-tag" style="color: var(--primary); background: rgba(99, 102, 241, 0.1); border-color: var(--primary);">// Origin : Nepal</span>
+                <p>
+                    My Senior Honors Thesis investigates how KV cache
+                    quantization and attention architectures influence
+                    memory consumption, inference latency, throughput,
+                    and model quality.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tech-tag">NVIDIA H100</span>
+                    <span class="tech-tag">CUDA</span>
+                    <span class="tech-tag">llama.cpp</span>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">LLM Inference</span>
+                    <span class="tech-tag">KV Cache</span>
+
                 </div>
 
-                <div>
-                    <a href="projects.html" class="btn">Explore Projects</a>
-                    <a href="#contact" class="btn" style="margin-left: 10px;">Connect</a>
+                <div class="button-group">
+
+                    <a href="projects.html#thesis" class="btn">
+                        Explore Research →
+                    </a>
+
+                    <a href="experience.html#sure26" class="btn">
+                        SURE 2026
+                    </a>
+
                 </div>
-            </div>
+
+            </article>
+
         </section>
+
+        <!-- FEATURED PROJECTS -->
 
         <section>
-            <h2 class="section-title">// FEATURED_ARCHITECTURE</h2>
-            <div class="card">
-                <span class="date-tag">JAN 2026 – MAY 2026</span>
-                <h3>Station-Fall: Rogue-like Engine & Game</h3>
-                <p style="color: var(--text-muted); margin: 1rem 0;">Collaborated in an 8-person team to engineer and deploy a feature-complete 2D top-down roguelike shooter engine in Python/Pygame, featuring state-driven logic, automated unit test suites, and dynamic WebAssembly production hosting.</p>
-                <div style="margin-bottom: 1.5rem;">
-                    <span class="tech-tag">Python</span><span class="tech-tag">Pygame</span><span class="tech-tag">OOP</span><span class="tech-tag">Agile (Scrum)</span><span class="tech-tag">WebAssembly</span>
-                </div>
-                <a href="https://stationfallteam.github.io/Station-fall/" target="_blank" class="btn" style="font-size: 0.85rem; padding: 0.5rem 1rem;">Play Station-Fall</a>
+
+            <h2 class="section-title">
+                // SELECTED_PROJECTS
+            </h2>
+
+            <div class="grid">
+
+                <article class="card">
+
+                    <span class="category">
+                        COMPUTER VISION
+                    </span>
+
+                    <h3>Hazard Lens</h3>
+
+                    <p>
+                        A real-time fall detection and emergency
+                        response prototype developed at HackDearborn 5.
+                    </p>
+
+                    <div class="tags">
+
+                        <span class="tech-tag">Computer Vision</span>
+                        <span class="tech-tag">Ollama</span>
+                        <span class="tech-tag">AI</span>
+
+                    </div>
+
+                    <a href="projects.html#hazard" class="text-link">
+                        View Project →
+                    </a>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">
+                        MACHINE LEARNING
+                    </span>
+
+                    <h3>The Gatherer's Guide</h3>
+
+                    <p>
+                        An agricultural risk prediction application
+                        built using machine learning and historical
+                        climate data.
+                    </p>
+
+                    <div class="tags">
+
+                        <span class="tech-tag">XGBoost</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Flask</span>
+
+                    </div>
+
+                    <a href="projects.html#gatherers" class="text-link">
+                        View Project →
+                    </a>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">
+                        GAME DEVELOPMENT
+                    </span>
+
+                    <h3>Station-Fall</h3>
+
+                    <p>
+                        A browser-playable 2D roguelike shooter
+                        developed with an eight-person team.
+                    </p>
+
+                    <div class="tags">
+
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Pygame</span>
+                        <span class="tech-tag">WebAssembly</span>
+
+                    </div>
+
+                    <a href="https://stationfallteam.github.io/Station-fall/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-link">
+
+                        Play Game ↗
+
+                    </a>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">
+                        INFRASTRUCTURE
+                    </span>
+
+                    <h3>Personal Homelab</h3>
+
+                    <p>
+                        Exploring self-hosting, local AI,
+                        networking, and infrastructure through
+                        hands-on experimentation.
+                    </p>
+
+                    <div class="tags">
+
+                        <span class="tech-tag">Linux</span>
+                        <span class="tech-tag">Local AI</span>
+                        <span class="tech-tag">Networking</span>
+
+                    </div>
+
+                    <a href="projects.html#homelab" class="text-link">
+                        View Project →
+                    </a>
+
+                </article>
+
             </div>
+
+            <div class="button-group">
+
+                <a href="projects.html" class="btn">
+                    View All Projects →
+                </a>
+
+            </div>
+
         </section>
 
-        <section id="contact" class="contact-footer">
-            <h2 class="section-title">// CONNECT_REMOTE</h2>
-            <div class="contact-links">
-                <a href="mailto:mkhatri5@kent.edu" class="btn">Email</a>
-                <a href="https://linkedin.com/in/meherajkhatri/" target="_blank" class="btn">LinkedIn: /meherajkhatri</a>
-                <a href="https://github.com/meherajkhatri" target="_blank" class="btn">GitHub: @meherajkhatri</a>
+        <!-- TECHNICAL INTERESTS -->
+
+        <section>
+
+            <h2 class="section-title">
+                // TECHNICAL_INTERESTS
+            </h2>
+
+            <div class="card">
+
+                <div class="tags">
+
+                    <span class="tech-tag">Software Engineering</span>
+                    <span class="tech-tag">AI Systems</span>
+                    <span class="tech-tag">GPU Computing</span>
+                    <span class="tech-tag">Machine Learning</span>
+                    <span class="tech-tag">Computer Vision</span>
+                    <span class="tech-tag">Infrastructure</span>
+                    <span class="tech-tag">Game Development</span>
+                    <span class="tech-tag">Applied Research</span>
+
+                </div>
+
             </div>
+
         </section>
+
+        <!-- CONTACT -->
+
+        <section id="contact" class="contact-footer">
+
+            <h2 class="section-title">
+                // CONNECT
+            </h2>
+
+            <h2>Let's build something together.</h2>
+
+            <p>
+                I'm currently exploring Summer 2027 internship
+                opportunities in software engineering,
+                AI systems, and applied research.
+            </p>
+
+            <div class="contact-links">
+
+                <a href="mailto:mkhatri5@kent.edu"
+                    class="btn btn-primary">
+
+                    Email Me
+
+                </a>
+
+                <a href="https://www.linkedin.com/in/meherajkhatri/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn">
+
+                    LinkedIn ↗
+
+                </a>
+
+                <a href="https://github.com/meherajkhatri"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn">
+
+                    GitHub ↗
+
+                </a>
+
+            </div>
+
+        </section>
+
     </main>
-    <footer>© 2026 Meheraj Khatri | All Rights Reserved</footer>
-    <script src="main.js"></script>
+
+    <footer>
+        © <span class="year">2026</span> Meheraj Khatri
+        · Built with HTML, CSS & JavaScript
+    </footer>
+
 </body>
+
 </html>

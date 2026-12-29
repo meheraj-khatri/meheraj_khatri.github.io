@@ -1,140 +1,563 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Experience | Meheraj Khatri</title>
+
+    <meta name="description"
+        content="Research, professional experience, and campus leadership of Meheraj Khatri.">
+
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <script src="main.js" defer></script>
+
 </head>
+
 <body>
+
     <nav>
         <div class="container nav-content">
-            <a href="index.html" class="logo">MK</a>
+
+            <a href="index.html" class="logo">
+                MK<span>.</span>
+            </a>
+
             <ul class="nav-links">
-                <li><a href="experience.html" class="active">Experience</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="experience.html">Experience</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="education.html">Education</a></li>
             </ul>
+
         </div>
     </nav>
 
-    <main class="container" style="padding-top: 2rem;">
-        
-        <section>
-            <h2 class="section-title">// WORK_EXPERIENCE</h2>
-            <div class="card">
-                <span class="date-tag">AUG 2026 – PRESENT</span>
-                <h3>Resident Assistant</h3>
-                <p style="color: var(--primary); font-family: 'Fira Code'; margin-bottom: 1rem;">University Housing at KSU</p>
-                <ul>
-                    <li>Serve as a primary student leader and resource for assigned hall residents, fostering an inclusive, safe, and engaging residential community within Kent State University housing.</li>
-                    <li>Design and execute educational, social, and inclusive programming aimed at building strong community bonds, academic success, and student retention.</li>
-                    <li>Respond to campus emergencies, conflict situations, and student crises, exercising calm judgment and adhering to university protocol.</li>
-                </ul>
-            </div>
+    <main class="container">
 
-            <div class="card">
-                <span class="date-tag">AUG 2025 – JULY 2026</span>
-                <h3>IT Specialist</h3>
-                <p style="color: var(--primary); font-family: 'Fira Code'; margin-bottom: 1rem;">SRWC at Kent State University</p>
-                <ul>
-                    <li>Managed facility-wide technical support, serving as the primary interpersonal contact resolving hardware, software, and access control issues for university staff.</li>
-                    <li>Ensured absolute compliance with university IT security standards through meticulous system deployment and proactive facility support.</li>
-                </ul>
-            </div>
+        <header class="page-header">
 
-            <div class="card">
-                <span class="date-tag">APRIL 2025 – JULY 2026</span>
-                <h3>Facility Supervisor</h3>
-                <p style="color: var(--primary); font-family: 'Fira Code'; margin-bottom: 1rem;">SRWC at Kent State University</p>
-                <ul>
-                    <li>Oversaw comprehensive building operations and served as the primary on-site decision-maker for incidents in a 150k+ sq. ft. campus facility.</li>
-                    <li>Supervised, guided, and mentored a team of student employees to ensure strict adherence to operational, safety, and customer service protocols.</li>
-                    <li>Acted as the frontline point of contact for troubleshooting any malfunctions and resolving guest conflicts at the SRWC.</li>
-                </ul>
-            </div>
+            <p class="terminal-text">&gt; Experience</p>
 
-            <div class="card">
-                <span class="date-tag">JULY 2024 – APRIL 2025</span>
-                <h3>Operations Assistant</h3>
-                <p style="color: var(--primary); font-family: 'Fira Code'; margin-bottom: 1rem;">SRWC at Kent State University</p>
-                <ul>
-                    <li>Delivered high-quality customer service at the Student Recreation and Wellness Center, actively enforcing facility policies to maintain a safe, welcoming environment.</li>
-                    <li>Rotated through multiple foundational public-facing positions, including the Welcome Desk and Fitness Floor, building strong communication skills with diverse campus populations.</li>
-                </ul>
-            </div>
-        </section>
+            <h1>Experience<span class="accent">.</span></h1>
+
+            <p>
+                My journey through undergraduate research,
+                technology, professional employment,
+                and campus leadership.
+            </p>
+
+        </header>
+
+        <!-- RESEARCH -->
 
         <section>
-            <h2 class="section-title">// RESEARCH_EXPERIENCE</h2>
-            <div class="card">
-                <span class="date-tag">JUNE 2025 – JULY 2025<br>JUNE 2026 – JULY 2026</span>
-                <h3>Undergraduate Research Fellow | SURE 2025, 2026</h3>
-                <p style="color: var(--primary); font-family: 'Fira Code'; margin-bottom: 1rem;">Kent State University</p>
+
+            <h2 class="section-title">
+                // RESEARCH_EXPERIENCE
+            </h2>
+
+            <article class="card featured-card" id="sure26">
+
+                <span class="date-tag">
+                    JUN 2026 – JUL 2026
+                </span>
+
+                <h3>
+                    Undergraduate Research Fellow & Student Leader
+                </h3>
+
+                <p class="organization">
+                    Kent State University · SURE 2026
+                </p>
+
+                <h4>
+                    Optimizing Key-Value Cache Architectures
+                    in Large Language Models
+                </h4>
+
+                <p>
+                    Selected for a second consecutive Summer
+                    Undergraduate Research Experience fellowship
+                    under the mentorship of Dr. Lei Xu.
+                </p>
+
                 <ul>
-                    <li>Completed two 8-week SURE research programs while collaborating with faculty mentors and managing independent research responsibilities.</li>
-                    <li>Engineered a Python data pipeline using Pandas to integrate and validate academic datasets from ACM, IEEE, Springer, and WoS.</li>
-                    <li>Applied systematic literature review frameworks to screen 60+ peer-reviewed publications and identify research gaps in AI's impact on pedagogy.</li>
+
+                    <li>
+                        Established an experimental baseline for
+                        investigating GPU memory bottlenecks in
+                        autoregressive LLM inference.
+                    </li>
+
+                    <li>
+                        Deployed and validated DeepSeek-MoE-16B,
+                        verifying 32.8 GB of model weights across
+                        seven checkpoint shards in BF16 precision.
+                    </li>
+
+                    <li>
+                        Developed Python compatibility scripts
+                        to resolve model-loading dependencies and
+                        support isolated PyTorch forward passes.
+                    </li>
+
+                    <li>
+                        Implemented GPU memory profiling using
+                        PyTorch CUDA memory hooks to investigate
+                        KV cache allocation.
+                    </li>
+
+                    <li>
+                        Investigated contiguous cache storage,
+                        PagedAttention, and low-bit quantization
+                        approaches.
+                    </li>
+
+                    <li>
+                        Established the experimental foundation
+                        for my Senior Honors Thesis.
+                    </li>
+
                 </ul>
-                <div style="margin-top: 1.5rem;">
-                    <a href="https://github.com/meherajkhatri/Data_Sort_SURE_Project" target="_blank" class="btn" style="font-size: 0.8rem; padding: 0.4rem 0.8rem;">GitHub Repo</a>
+
+                <div class="tags">
+
+                    <span class="tech-tag">PyTorch</span>
+                    <span class="tech-tag">CUDA</span>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Hugging Face</span>
+                    <span class="tech-tag">DeepSeek</span>
+                    <span class="tech-tag">Linux</span>
+                    <span class="tech-tag">GPU Profiling</span>
+
                 </div>
-            </div>
+
+                <a href="projects.html#thesis" class="btn">
+                    Explore Senior Honors Thesis →
+                </a>
+
+            </article>
+
+            <article class="card" id="sure25">
+
+                <span class="date-tag">
+                    JUN 2025 – JUL 2025
+                </span>
+
+                <h3>Undergraduate Research Fellow</h3>
+
+                <p class="organization">
+                    Kent State University · SURE 2025
+                </p>
+
+                <h4>
+                    Investigating Artificial Intelligence in Education
+                </h4>
+
+                <ul>
+
+                    <li>
+                        Conducted a systematic literature review
+                        exploring the integration of artificial
+                        intelligence in education.
+                    </li>
+
+                    <li>
+                        Developed Python automation tools to merge,
+                        clean, and deduplicate research datasets
+                        from ACM, IEEE, Springer, and Web of Science.
+                    </li>
+
+                    <li>
+                        Applied Kitchenham and Booth systematic
+                        literature review frameworks.
+                    </li>
+
+                    <li>
+                        Screened more than 60 peer-reviewed papers
+                        following a preliminary analysis of over
+                        40 publications.
+                    </li>
+
+                </ul>
+
+                <div class="tags">
+
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Data Processing</span>
+                    <span class="tech-tag">Automation</span>
+                    <span class="tech-tag">Research</span>
+
+                </div>
+
+                <a href="https://github.com/meherajkhatri/Data_Sort_SURE_Project"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn">
+
+                    GitHub Repository ↗
+
+                </a>
+
+            </article>
+
         </section>
+
+        <!-- PROFESSIONAL EXPERIENCE -->
 
         <section>
-            <h2 class="section-title">// LEADERSHIP_&_CAMPUS_ENGAGEMENT</h2>
-            <div class="card">
-                <span class="date-tag">SEP 2026 – PRESENT</span>
-                <h3>DI Fellows Apprentice</h3>
-                <p style="color: var(--primary); font-family: 'Fira Code'; margin-bottom: 1rem;">Kent State DI Hub</p>
-                <ul>
-                    <li>Collaborating with interdisciplinary teams to develop innovative solutions for real-world challenges.</li>
-                    <li>Enhancing project management and teamwork skills while applying computer science and technology concepts.</li>
-                </ul>
-            </div>
 
-            <div class="card">
-                <span class="date-tag">AUG 2026 – PRESENT</span>
-                <h3>Flashes Fellow Cohort Member</h3>
-                <ul>
-                    <li>Selected for a competitive leadership cohort focused on professional development and applied leadership strategies.</li>
-                    <li>Participating in monthly leadership workshops, networking events, and mentorship programming.</li>
-                    <li>Collaborating with peers to synthesize and present key learnings on leadership frameworks.</li>
-                </ul>
-            </div>
+            <h2 class="section-title">
+                // PROFESSIONAL_EXPERIENCE
+            </h2>
 
-            <div class="card">
-                <span class="date-tag">AUG 2026 – PRESENT</span>
-                <h3>Outreach &amp; IT Coordinator</h3>
-                <p style="color: var(--primary); font-family: 'Fira Code'; margin-bottom: 1rem;">Kent-NSA</p>
-                <ul>
-                    <li>Coordinate sponsorship and joint organization events and connect the organization with other student organizations, local businesses, and the Nepalese community.</li>
-                    <li>Act as a peer resource, assisting members during collaborative activities, programs, and sessions.</li>
-                </ul>
-            </div>
+            <article class="card">
 
-            <div class="card">
-                <span class="date-tag">APR 2026 – PRESENT</span>
+                <span class="date-tag">
+                    AUG 2026 – PRESENT
+                </span>
+
+                <h3>Resident Assistant</h3>
+
+                <p class="organization">
+                    Kent State University Housing
+                </p>
+
+                <ul>
+
+                    <li>
+                        Supported a residential community of
+                        40+ students and organized 6+ community
+                        development programs during Fall 2026.
+                    </li>
+
+                    <li>
+                        Provide peer support and connect residents
+                        with academic and campus resources.
+                    </li>
+
+                    <li>
+                        Respond to emergencies, student concerns,
+                        and interpersonal conflicts.
+                    </li>
+
+                    <li>
+                        Collaborate with university staff to
+                        maintain a safe and inclusive residential
+                        environment.
+                    </li>
+
+                </ul>
+
+                <div class="tags">
+
+                    <span class="tech-tag">Leadership</span>
+                    <span class="tech-tag">Conflict Resolution</span>
+                    <span class="tech-tag">Peer Mentoring</span>
+
+                </div>
+
+            </article>
+
+            <article class="card">
+
+                <span class="date-tag">
+                    AUG 2025 – JUL 2026
+                </span>
+
+                <h3>Federated Desktop Support Specialist</h3>
+
+                <p class="organization">
+                    Kent State Recreation & Wellness Services
+                </p>
+
+                <ul>
+
+                    <li>
+                        Provided technical support for administrative
+                        staff and student employees across hardware,
+                        software, and networking systems.
+                    </li>
+
+                    <li>
+                        Maintained point-of-sale terminals and
+                        Fusion membership management software.
+                    </li>
+
+                    <li>
+                        Configured desktop systems in accordance
+                        with university IT standards.
+                    </li>
+
+                    <li>
+                        Managed equipment procurement, deployment,
+                        maintenance, and surplus processing.
+                    </li>
+
+                </ul>
+
+                <div class="tags">
+
+                    <span class="tech-tag">IT Infrastructure</span>
+                    <span class="tech-tag">Desktop Support</span>
+                    <span class="tech-tag">Networking</span>
+                    <span class="tech-tag">Troubleshooting</span>
+
+                </div>
+
+            </article>
+
+            <article class="card">
+
+                <span class="date-tag">
+                    APR 2025 – JUL 2026
+                </span>
+
+                <h3>Facility Supervisor</h3>
+
+                <p class="organization">
+                    Kent State Recreation & Wellness Services
+                </p>
+
+                <ul>
+
+                    <li>
+                        Supervised daily facility operations and
+                        delegated responsibilities to student staff.
+                    </li>
+
+                    <li>
+                        Led emergency response, conflict resolution,
+                        and risk management activities.
+                    </li>
+
+                    <li>
+                        Coordinated with university police and
+                        emergency medical services when required.
+                    </li>
+
+                </ul>
+
+            </article>
+
+            <article class="card">
+
+                <span class="date-tag">
+                    AUG 2024 – JUL 2026
+                </span>
+
+                <h3>Additional Recreation & Wellness Roles</h3>
+
+                <p class="organization">
+                    Kent State University
+                </p>
+
+                <ul>
+
+                    <li>
+                        Emergency Response Team Member
+                        · April 2025 – July 2026
+                    </li>
+
+                    <li>
+                        Guest Services & Facility Specialist
+                        · January 2025 – May 2025
+                    </li>
+
+                    <li>
+                        Operations and Guest Services Assistant
+                        · August 2024 – December 2024
+                    </li>
+
+                </ul>
+
+            </article>
+
+        </section>
+
+        <!-- LEADERSHIP -->
+
+        <section>
+
+            <h2 class="section-title">
+                // LEADERSHIP_AND_COMMUNITY
+            </h2>
+
+            <article class="card" id="hacksu">
+
+                <span class="date-tag">
+                    APR 2026 – PRESENT
+                </span>
+
                 <h3>Leadership Team Member</h3>
-                <p style="color: var(--primary); font-family: 'Fira Code'; margin-bottom: 1rem;">HacKSU</p>
+
+                <p class="organization">
+                    HacKSU
+                </p>
+
                 <ul>
-                    <li>Collaborate with executive board members to design, structure, and test educational workshop content.</li>
-                    <li>Serve on the core organizing team coordinating high-impact events and weekly operational meetings to maximize student engagement and membership growth.</li>
-                    <li>Facilitate digital outreach and cross-functional peer-to-peer marketing strategies to accelerate onboarding and support.</li>
+
+                    <li>
+                        Co-led a hands-on Homelabbing & Local AI
+                        workshop with Ian Rohrbacher using a live
+                        homelab demonstration.
+                    </li>
+
+                    <li>
+                        Support developer-focused technical workshops
+                        and learning opportunities.
+                    </li>
+
+                    <li>
+                        Assist with sponsorship outreach,
+                        marketing, and community events.
+                    </li>
+
                 </ul>
-            </div>
+
+                <div class="tags">
+
+                    <span class="tech-tag">Local AI</span>
+                    <span class="tech-tag">Homelabbing</span>
+                    <span class="tech-tag">Public Speaking</span>
+                    <span class="tech-tag">Technical Education</span>
+
+                </div>
+
+                <a href="projects.html#homelab" class="text-link">
+                    Explore Homelab →
+                </a>
+
+            </article>
+
+            <article class="card">
+
+                <span class="date-tag">
+                    SEP 2026 – PRESENT
+                </span>
+
+                <h3>Design Innovation Fellow Apprentice</h3>
+
+                <p class="organization">
+                    Kent State Design Innovation
+                </p>
+
+                <p>
+                    Collaborate with interdisciplinary teams
+                    to explore real-world challenges through
+                    design thinking, creative problem-solving,
+                    project management, and technology.
+                </p>
+
+            </article>
+
+            <article class="card">
+
+                <span class="date-tag">
+                    AUG 2026 – PRESENT
+                </span>
+
+                <h3>Flash Fellow</h3>
+
+                <p class="organization">
+                    The Pepsi Leadership Center
+                </p>
+
+                <p>
+                    Participate in monthly leadership workshops,
+                    mentorship sessions, and collaborative
+                    activities exploring applied leadership
+                    frameworks.
+                </p>
+
+            </article>
+
+            <article class="card">
+
+                <span class="date-tag">
+                    SEP 2026 – PRESENT
+                </span>
+
+                <h3>Outreach & IT Coordinator</h3>
+
+                <p class="organization">
+                    Nepalese Student Association · Kent-NSA
+                </p>
+
+                <ul>
+
+                    <li>
+                        Manage organizational IT systems and
+                        digital resources.
+                    </li>
+
+                    <li>
+                        Coordinate outreach with local businesses,
+                        campus organizations, and regional
+                        community groups.
+                    </li>
+
+                    <li>
+                        Support sponsorship initiatives and
+                        collaborative cultural events.
+                    </li>
+
+                </ul>
+
+                <p>
+                    Previously served as an Executive Board Member
+                    from August 2025 to August 2026.
+                </p>
+
+            </article>
+
         </section>
 
-        <section id="contact" class="contact-footer">
-            <h2 class="section-title">// CONNECT</h2>
+        <section class="contact-footer">
+
+            <h2>Let's connect.</h2>
+
             <div class="contact-links">
-                <a href="mailto:mkhatri5@kent.edu" class="btn">Email</a>
-                <a href="https://linkedin.com/in/meherajkhatri/" target="_blank" class="btn">LinkedIn: /meherajkhatri</a>
-                <a href="https://github.com/meherajkhatri" target="_blank" class="btn">GitHub: @meherajkhatri</a>
+
+                <a href="mailto:mkhatri5@kent.edu" class="btn">
+                    Email
+                </a>
+
+                <a href="https://www.linkedin.com/in/meherajkhatri/"
+                    class="btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    LinkedIn ↗
+
+                </a>
+
+                <a href="https://github.com/meherajkhatri"
+                    class="btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    GitHub ↗
+
+                </a>
+
             </div>
+
         </section>
+
     </main>
-    <footer>© 2026 Meheraj Khatri | All Rights Reserved</footer>
+
+    <footer>
+        © <span class="year">2026</span> Meheraj Khatri
+    </footer>
+
 </body>
+
 </html>

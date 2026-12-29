@@ -1,66 +1,87 @@
-# Meheraj Khatri | Software Engineer
-**Computer Science at Kent State University** *Systems Architecture | Data Engineering | Full-Stack Development*
+# Hi, I'm Meheraj Khatri 👋
 
----
+Computer Science Honors Senior at Kent State University.
 
-## Overview
-I am a Computer Science student at Kent State University specializing in **low-level systems architecture**, **automated data pipelines**, and **agile team-based software engineering**. I am actively seeking **research opportunities, internships, co-op roles, and other hands-on experiences**.
+I'm interested in software engineering, AI systems,
+LLM inference optimization, and infrastructure.
 
-## Technical Matrix
-* **Languages:** Python, C++, MySQL, JavaScript, HTML/CSS, PostgreSQL.
-* **Frameworks & Libraries:** Flask, React, Node.js, Pandas, Pygame, XGBoost, SLR Frameworks.
-* **Systems & Ops:** Docker Compose, WebAssembly, Linux (Ubuntu/Debian), OS Kernel Logic, 3NF Database Design, WINPAK Access Control.
-* **Tools:** Git/GitHub, Terminal/Shell Scripting, RStudio, Fusion.
+- 🎓 Graduating December 2027
+- 🔬 Two-time SURE Undergraduate Research Fellow
+- 🧠 Researching KV cache optimization in LLM inference
+- 💻 HacKSU Leadership Team Member
+- 🖥️ Homelabbing and local AI enthusiast
+- 🚀 Seeking Summer 2027 internships
 
-## Professional & Leadership Experience
+## Research
 
-### **Resident Assistant** | University Housing at KSU
-*Aug 2026 – Present*
-* Support assigned hall residents and foster an inclusive, safe, and engaging residential community.
-* Plan educational, social, and inclusive programming focused on community, academic success, and retention.
-* Respond to emergencies and conflicts while following university protocols.
+### Senior Honors Thesis
+Comparative Analysis of KV Cache Data Structures and
+Attention Architectures in Large Language Model Inference
 
-### **IT Specialist** | SRWC at Kent State University
-*Aug 2025 – Jul 2026*
-* Managed facility-wide technical support for hardware, software, and access control issues.
-* Maintained university IT security standards through deployment and proactive facility support.
+Investigating how attention architectures and KV cache
+precision affect GPU memory, inference performance,
+and model quality.
 
-### **Facility Supervisor** | SRWC at Kent State University
-*Apr 2025 – Jul 2026*
-* Oversaw building operations and incident response in a 150k+ sq. ft. campus facility.
-* Supervised and mentored student employees while enforcing operational, safety, and service protocols.
+Research environment:
+NVIDIA H100 NVL, CUDA, llama.cpp, Python and Linux.
 
-### **Operations Assistant** | SRWC at Kent State University
-*Jul 2024 – Apr 2025*
-* Delivered customer service and enforced facility policies at the Student Recreation and Wellness Center.
-* Worked across the Welcome Desk and Fitness Floor to support diverse campus populations.
+### SURE 2026
+Optimizing Key-Value Cache Architectures in LLMs
 
-### **Undergraduate Research Fellow** | SURE 2025, 2026
-*Jun 2025 – Jul 2025; Jun 2026 – Jul 2026*
-* Completed two 8-week SURE research programs while collaborating with faculty mentors.
-* Built a Python/Pandas pipeline to integrate academic datasets from ACM, IEEE, Springer, and WoS.
-* Applied systematic literature review methods to identify research gaps in AI's impact on pedagogy.
+Established an experimental baseline using
+DeepSeek-MoE-16B, PyTorch and GPU memory profiling.
 
-### **Leadership & Campus Engagement**
-* DI Fellows Apprentice at the Kent State DI Hub, beginning September 2026.
-* Flashes Fellow Cohort Member, beginning August 2026.
-* Outreach & IT Coordinator for Kent-NSA, beginning August 2026.
-* Leadership Team Member at HacKSU, beginning April 2026.
+### SURE 2025
+Artificial Intelligence in Education
 
-## Key Projects
+Developed Python automation tools for academic
+research data integration and processing.
 
-### **The Gatherer's Guide (Kent Hack Enough 2026 Hackathon)**
-* Built a full-stack predictive web ecosystem using React, Node.js, and Flask to help local farmers mitigate crop loss.
-* Designed an ML pipeline processing ~96,000 historical data points with an XGBoost engine to predict agricultural risk vectors.
+[Research Repository](https://github.com/meherajkhatri/Data_Sort_SURE_Project)
 
-### **Station-Fall: Rogue-like Engine Architecture**
-* Programmed core engine subsystems, delayed-camera matrices, and automated QA testing frameworks inside an 8-person team.
-* Successfully built compatibility wrappers to port the Pygame architecture to WebAssembly for Cassini distribution servers.
+## Technical Skills
 
-## Connectivity
-* **LinkedIn:** [linkedin.com/in/meherajkhatri/](https://linkedin.com/in/meherajkhatri/)
-* **Email:** [mkhatri5@kent.edu](mailto:mkhatri5@kent.edu)
-* **Portfolio:** [meheraj-khatri.github.io](https://meherajkhatri.github.io)
+**Languages**
 
----
-© 2026 Meheraj Khatri
+Python, C++, JavaScript, SQL, HTML, CSS
+
+**AI & Machine Learning**
+
+PyTorch, Hugging Face, CUDA, XGBoost, Ollama
+
+**Frameworks & Development**
+
+React, Flask, Node.js, Pygame, Unity
+
+**Infrastructure & Tools**
+
+Linux, Git, GitHub, Docker Compose, WebAssembly
+
+## Selected Projects
+
+### Hazard Lens
+Real-time fall detection and emergency response
+prototype using computer vision and local AI.
+
+### The Gatherer's Guide
+Machine learning application for agricultural
+risk prediction.
+
+[Repository](https://github.com/KHE-2026-HackSquad/gatherers-guide)
+
+### Station-Fall
+A browser-playable 2D roguelike shooter built
+with Python and Pygame.
+
+[Play Game](https://stationfallteam.github.io/Station-fall/)
+| [Repository](https://github.com/StationFallTeam/Station-fall)
+
+### Knife Ninja
+A 2D side-scrolling platformer developed
+using Unity 6.
+
+## Connect With Me
+
+- [Portfolio](https://meherajkhatri.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/meherajkhatri/)
+- [Email](mailto:mkhatri5@kent.edu)

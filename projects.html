@@ -1,122 +1,782 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Projects | Meheraj Khatri</title>
+
+    <meta name="description"
+        content="Software engineering, machine learning, LLM inference research, infrastructure, and game development projects by Meheraj Khatri.">
+
     <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <script src="main.js" defer></script>
+
 </head>
+
 <body>
+
     <nav>
         <div class="container nav-content">
-            <a href="index.html" class="logo">MK</a>
+
+            <a href="index.html" class="logo">
+                MK<span>.</span>
+            </a>
+
             <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
                 <li><a href="experience.html">Experience</a></li>
-                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="projects.html">Projects</a></li>
                 <li><a href="education.html">Education</a></li>
             </ul>
+
         </div>
     </nav>
 
-    <main class="container" style="padding-top: 2rem;">
-        <h2 class="section-title">// ENGINEERING_PROJECTS</h2>
+    <main class="container">
 
-        <div class="card">
-            <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0.5rem;">
-                <h3>The Gatherer's Guide (Kent Hack Enough 2026)</h3>
-                <span class="date-tag" style="position: static; margin-bottom: 0.5rem;">HACKATHON PROJECT</span>
-            </div>
-            <div style="margin: 0.5rem 0 1.5rem;">
-                <span class="tech-tag">Python (Flask)</span><span class="tech-tag">React</span><span class="tech-tag">Node.js</span><span class="tech-tag">XGBoost</span><span class="tech-tag">Docker Compose</span><span class="tech-tag">Open-Meteo API</span>
-            </div>
-            <ul>
-                <li>Co-developed a full-stack predictive data tool in a 24-hour sprint to assist local Portage County farmers in making data-driven planting decisions.</li>
-                <li>Built an end-to-end Machine Learning pipeline utilizing an XGBoost model trained on ~96,000 rows of historical climate data to calculate agricultural loss risks for foundational crops (corn, soy, wheat).</li>
-                <li>Integrated real-time live 7-day weather forecasts and dynamic soil saturation indices via Open-Meteo REST endpoints.</li>
-                <li>Designed and connected the "Shaman" UI React dashboard, successfully translating complex statistical models into easily digestible data "Omens" for end-users.</li>
-            </ul>
-            <div style="margin-top: 1.5rem; display: flex; gap: 10px; flex-wrap: wrap;">
-                <a href="https://github.com/KHE-2026-HackSquad/gatherers-guide" target="_blank" class="btn" style="font-size: 0.8rem; padding: 0.4rem 0.8rem;">GitHub Repo</a>
-                <a href="https://devpost.com/software/the-gatherer-s-guide" target="_blank" class="btn" style="font-size: 0.8rem; padding: 0.4rem 0.8rem;">Devpost Link</a>
-            </div>
+        <header class="page-header">
+
+            <p class="terminal-text">&gt; Projects</p>
+
+            <h1>Projects<span class="accent">.</span></h1>
+
+            <p>
+                A collection of research, software engineering,
+                hackathon, infrastructure, and game development projects.
+            </p>
+
+        </header>
+
+        <!-- PROJECT FILTERS -->
+
+        <div class="filters" aria-label="Filter projects">
+
+            <button class="filter-btn active"
+                data-filter="all"
+                aria-pressed="true">
+                All
+            </button>
+
+            <button class="filter-btn"
+                data-filter="ai"
+                aria-pressed="false">
+                AI & ML
+            </button>
+
+            <button class="filter-btn"
+                data-filter="research"
+                aria-pressed="false">
+                Research
+            </button>
+
+            <button class="filter-btn"
+                data-filter="software"
+                aria-pressed="false">
+                Software
+            </button>
+
+            <button class="filter-btn"
+                data-filter="games"
+                aria-pressed="false">
+                Games
+            </button>
+
+            <button class="filter-btn"
+                data-filter="systems"
+                aria-pressed="false">
+                Systems
+            </button>
+
         </div>
 
-        <div class="card">
-            <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0.5rem;">
-                <h3>Station-Fall Game</h3>
-                <span class="date-tag" style="position: static; margin-bottom: 0.5rem;">JAN 2026 – MAY 2026</span>
-            </div>
-            <div style="margin: 0.5rem 0 1.5rem;">
-                <span class="tech-tag">Python</span><span class="tech-tag">Pygame</span><span class="tech-tag">Agile (Scrum/Kanban)</span><span class="tech-tag">Software Testing</span><span class="tech-tag">WebAssembly</span>
-            </div>
-            <ul>
-                <li>Collaborated within an 8-person team to construct, design, and deploy a feature-complete, top-down roguelike shooter engine following strict Agile sprint methodologies.</li>
-                <li>Engineered core engine infrastructure, including an optimized delayed-follow camera tracking matrix and a modular parallax star background system.</li>
-                <li>Programmed micro-physics loops and handling for player-to-enemy physical collisions to ensure high-fidelity spatial motion.</li>
-                <li>Designed and styled critical UI elements: damage-responsive "floating text" popups, custom status menu layouts, and operational gameplay instruction boxes.</li>
-                <li>Authored automated integration unit testing suites for inventory data logic, health pools, and camera positioning coordinates via Python's `unittest` library.</li>
-                <li>Overcame environment constraints by troubleshooting WebAssembly compilation and rendering bugs to establish deployment pipelines on the Cassini Server.</li>
-            </ul>
-            <div style="margin-top: 1.5rem;">
-                <a href="https://github.com/StationFallTeam/Station-fall" target="_blank" class="btn" style="font-size: 0.8rem; padding: 0.4rem 0.8rem;">GitHub Repo</a>
-                <a href="https://stationfallteam.github.io/Station-fall/" target="_blank" class="btn" style="font-size: 0.8rem; padding: 0.4rem 0.8rem;">Play Live Game</a>
-            </div>
-        </div>
+        <section id="project-list">
 
-        <div class="card">
-            <h3>Rent & Roam Car Rental Services</h3>
-            <div style="margin: 0.5rem 0 1.5rem;">
-                <span class="tech-tag">Python</span><span class="tech-tag">Flask</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">AJAX</span><span class="tech-tag">UI/UX</span>
-            </div>
-            <ul>
-                <li>Co-engineered a full-stack car rental platform adhering to Schneiderman’s 8 Golden Rules of Interface Design for high-utility UX.</li>
-                <li>Implemented AJAX for dynamic front-end features, facilitating real-time search results without requiring browser reloads.</li>
-                <li>Architected a relational database schema in PostgreSQL to manage user accounts, vehicle inventory, and real-time reservation tracking.</li>
-                <li>Designed primary "Purchase" and "Reservation" interfaces, incorporating automatic cost calculation and calendar-based error handling.</li>
-                <li>Implemented secure user authentication and session management via Flask with informative notification banners.</li>
-            </ul>
-            <div style="margin-top: 1.5rem; display: flex; gap: 10px; flex-wrap: wrap;">
-                <a href="https://github.com/CRB112/HICProject" target="_blank" class="btn" style="font-size: 0.8rem; padding: 0.4rem 0.8rem;">GitHub Repo</a>
-            </div>
-        </div>
+            <!-- THESIS -->
 
-        <div class="card">
-            <h3>University Database Management System</h3>
-            <div style="margin: 0.5rem 0 1.5rem;">
-                <span class="tech-tag">MySQL</span><span class="tech-tag">Flask/PHP</span><span class="tech-tag">Database Design</span><span class="tech-tag">3NF</span>
-            </div>
-            <ul>
-                <li>Architected a full-stack relational database system normalized to 3NF to manage course registration and grading operations.</li>
-                <li>Implemented Role-Based Access Control (RBAC) and secure authentication for Admin, Instructor, and Student roles.</li>
-                <li>Engineered advanced SQL logic using triggers and constraints to enforce data integrity and generate analytical reports on enrollment and GPA trends.</li>
-            </ul>
-            <div style="margin-top: 1.5rem; display: flex; gap: 10px; flex-wrap: wrap;">
-                <a href="https://github.com/CRB112/DatabaseProject" target="_blank" class="btn" style="font-size: 0.8rem; padding: 0.4rem 0.8rem;">GitHub Repo</a>
-            </div>
-        </div>
+            <article class="card project-card featured-card"
+                id="thesis"
+                data-category="ai research systems">
 
-        <div class="card">
-            <h3>Banker’s Algorithm Simulation</h3>
-            <div style="margin: 0.5rem 0 1.5rem;">
-                <span class="tech-tag">C++</span><span class="tech-tag">Operating Systems</span><span class="tech-tag">Data Structures</span>
-            </div>
-            <ul>
-                <li>Developed a deadlock avoidance simulator in C++ that evaluates system safety states by analyzing resource allocation and demand matrices.</li>
-                <li>Optimized resource management logic implementing the Banker’s Algorithm to dynamically calculate "Need" matrices and safe execution sequences.</li>
-            </ul>
-            <div style="margin-top: 1.5rem; display: flex; gap: 10px; flex-wrap: wrap;">
-                <a href="https://github.com/meherajkhatri/OS_BankersAlgorithm_Project" target="_blank" class="btn" style="font-size: 0.8rem; padding: 0.4rem 0.8rem;">GitHub Repo</a>
-            </div>
-        </div>
+                <div class="card-header">
 
-        <section id="contact" class="contact-footer">
-            <h2 class="section-title">// CONNECT</h2>
-            <div class="contact-links">
-                <a href="mailto:mkhatri5@kent.edu" class="btn">Email</a>
-                <a href="https://linkedin.com/in/meherajkhatri/" target="_blank" class="btn">LinkedIn: /meherajkhatri</a>
-                <a href="https://github.com/meherajkhatri" target="_blank" class="btn">GitHub: @meherajkhatri</a>
-            </div>
+                    <span class="category">
+                        SENIOR HONORS THESIS
+                    </span>
+
+                    <span class="status-badge">
+                        IN PROGRESS
+                    </span>
+
+                </div>
+
+                <h3>
+                    Comparative Analysis of KV Cache Data Structures
+                    and Attention Architectures in LLM Inference
+                </h3>
+
+                <p class="organization">
+                    Kent State University · Fall 2026 – Present
+                </p>
+
+                <p>
+                    Investigating how attention architectures and
+                    KV cache quantization influence memory consumption,
+                    inference latency, throughput, and language model
+                    quality.
+                </p>
+
+                <h4>Research Scope</h4>
+
+                <ul>
+
+                    <li>
+                        Multi-Head Attention (MHA)
+                        — DeepSeek-MoE-16B-Base
+                    </li>
+
+                    <li>
+                        Grouped-Query Attention (GQA)
+                        — Llama 3.1 8B or equivalent
+                    </li>
+
+                    <li>
+                        Multi-Head Latent Attention (MLA)
+                        — DeepSeek-V2-Lite
+                    </li>
+
+                </ul>
+
+                <h4>Experimental Design</h4>
+
+                <ul>
+
+                    <li>
+                        Compare 16-bit, 8-bit, and 4-bit
+                        KV cache precision while maintaining
+                        fixed 16-bit model weights.
+                    </li>
+
+                    <li>
+                        Benchmark context lengths from 512 to
+                        4,096 tokens, extending up to 32,768
+                        tokens for supported models.
+                    </li>
+
+                    <li>
+                        Evaluate Time to First Token, Time per
+                        Output Token, throughput, peak VRAM usage,
+                        and WikiText-2 perplexity.
+                    </li>
+
+                </ul>
+
+                <h4>Research Environment</h4>
+
+                <p>
+                    NVIDIA H100 NVL with 94 GB VRAM,
+                    CUDA 12.8, Linux, llama.cpp,
+                    Flash Attention, and Python.
+                </p>
+
+                <h4>Expected Deliverables</h4>
+
+                <p>
+                    An open-source benchmarking suite and
+                    performance comparisons to help developers
+                    evaluate memory, latency, throughput, and
+                    model quality trade-offs.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tech-tag">NVIDIA H100</span>
+                    <span class="tech-tag">CUDA</span>
+                    <span class="tech-tag">llama.cpp</span>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Quantization</span>
+                    <span class="tech-tag">Benchmarking</span>
+
+                </div>
+
+                <a href="experience.html#sure26" class="btn">
+                    View Baseline Research →
+                </a>
+
+            </article>
+
+            <!-- HAZARD LENS -->
+
+            <article class="card project-card"
+                id="hazard"
+                data-category="ai software">
+
+                <span class="category">
+                    HACKDEARBORN 5 · FALL 2026
+                </span>
+
+                <h3>Hazard Lens</h3>
+
+                <h4>
+                    Real-Time Fall Detection & Emergency Response
+                </h4>
+
+                <p>
+                    Collaborated with a four-person team to develop
+                    a camera-based fall detection prototype for
+                    warehouses and care facilities.
+                </p>
+
+                <ul>
+
+                    <li>
+                        Real-time posture tracking and fall detection.
+                    </li>
+
+                    <li>
+                        Multi-camera monitoring and emergency alerts.
+                    </li>
+
+                    <li>
+                        Ollama-powered AI Safety Coach.
+                    </li>
+
+                    <li>
+                        Simulated fall testing to evaluate detection
+                        behavior and system responses.
+                    </li>
+
+                </ul>
+
+                <div class="tags">
+
+                    <span class="tech-tag">Computer Vision</span>
+                    <span class="tech-tag">Artificial Intelligence</span>
+                    <span class="tech-tag">Ollama</span>
+                    <span class="tech-tag">Real-Time Systems</span>
+
+                </div>
+
+                <!-- Add your Hazard Lens repository and demo links here. -->
+
+            </article>
+
+            <!-- GATHERER'S GUIDE -->
+
+            <article class="card project-card"
+                id="gatherers"
+                data-category="ai software">
+
+                <span class="category">
+                    KENT HACK ENOUGH 2026
+                </span>
+
+                <h3>The Gatherer's Guide</h3>
+
+                <h4>
+                    Machine Learning for Agricultural Risk Prediction
+                </h4>
+
+                <p>
+                    Co-developed a full-stack application during
+                    a 24-hour hackathon to help Portage County farmers
+                    make data-informed planting decisions.
+                </p>
+
+                <ul>
+
+                    <li>
+                        Built an XGBoost machine learning pipeline
+                        using approximately 96,000 historical
+                        climate records.
+                    </li>
+
+                    <li>
+                        Calculated agricultural loss risks for
+                        corn, soybeans, and wheat.
+                    </li>
+
+                    <li>
+                        Integrated seven-day forecasts and soil
+                        saturation indicators through Open-Meteo.
+                    </li>
+
+                    <li>
+                        Developed a React dashboard to communicate
+                        predictions and agricultural risk indicators.
+                    </li>
+
+                </ul>
+
+                <div class="tags">
+
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Flask</span>
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">XGBoost</span>
+                    <span class="tech-tag">Docker Compose</span>
+
+                </div>
+
+                <div class="button-group">
+
+                    <a href="https://github.com/KHE-2026-HackSquad/gatherers-guide"
+                        class="btn"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        GitHub ↗
+
+                    </a>
+
+                    <a href="https://devpost.com/software/the-gatherer-s-guide"
+                        class="btn"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        Devpost ↗
+
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- HOMELAB -->
+
+            <article class="card project-card"
+                id="homelab"
+                data-category="ai systems">
+
+                <span class="category">
+                    PERSONAL INFRASTRUCTURE
+                </span>
+
+                <h3>Personal Homelab & Local AI</h3>
+
+                <p>
+                    A personal environment for experimenting with
+                    infrastructure, self-hosted applications,
+                    networking, and locally hosted AI models.
+                </p>
+
+                <p>
+                    I used this setup during a HacKSU workshop
+                    co-led with Ian Rohrbacher to demonstrate
+                    homelabbing fundamentals and local AI inference.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tech-tag">Linux</span>
+                    <span class="tech-tag">Networking</span>
+                    <span class="tech-tag">Local AI</span>
+                    <span class="tech-tag">Self-Hosting</span>
+
+                </div>
+
+                <a href="experience.html#hacksu" class="text-link">
+                    Workshop Experience →
+                </a>
+
+            </article>
+
+            <!-- KNIFE NINJA -->
+
+            <article class="card project-card"
+                id="knife"
+                data-category="games software">
+
+                <span class="category">
+                    GAME DEVELOPMENT · FALL 2026
+                </span>
+
+                <h3>Knife Ninja</h3>
+
+                <h4>Level 1 — Moonlit Pass</h4>
+
+                <p>
+                    Developed a 2D side-scrolling platformer
+                    using Unity 6 alongside Ishan Gajera
+                    and Ayush Patel.
+                </p>
+
+                <p>
+                    Created Moonlit Pass as part of Introduction
+                    to Game Programming at Kent State University,
+                    gaining experience in collaborative development,
+                    level design, and gameplay testing.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tech-tag">Unity 6</span>
+                    <span class="tech-tag">2D Games</span>
+                    <span class="tech-tag">Level Design</span>
+
+                </div>
+
+                <!-- Add your gameplay video and GitHub links here. -->
+
+            </article>
+
+            <!-- STATION FALL -->
+
+            <article class="card project-card"
+                id="stationfall"
+                data-category="games software">
+
+                <span class="category">
+                    GAME DEVELOPMENT · SPRING 2026
+                </span>
+
+                <h3>Station-Fall</h3>
+
+                <p>
+                    Collaborated with an eight-person development
+                    team to build and deploy a browser-playable
+                    2D top-down roguelike shooter.
+                </p>
+
+                <ul>
+
+                    <li>
+                        Developed delayed-follow camera tracking
+                        and a modular parallax star background.
+                    </li>
+
+                    <li>
+                        Implemented collision handling between
+                        players and enemies.
+                    </li>
+
+                    <li>
+                        Designed damage indicators, status menus,
+                        and gameplay instructions.
+                    </li>
+
+                    <li>
+                        Developed automated tests for inventory,
+                        health, and camera positioning using
+                        Python's unittest library.
+                    </li>
+
+                    <li>
+                        Troubleshot WebAssembly compilation and
+                        rendering issues during deployment.
+                    </li>
+
+                </ul>
+
+                <div class="tags">
+
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Pygame</span>
+                    <span class="tech-tag">WebAssembly</span>
+                    <span class="tech-tag">Unit Testing</span>
+                    <span class="tech-tag">Agile</span>
+
+                </div>
+
+                <div class="button-group">
+
+                    <a href="https://stationfallteam.github.io/Station-fall/"
+                        class="btn btn-primary"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        Play Game ↗
+
+                    </a>
+
+                    <a href="https://github.com/StationFallTeam/Station-fall"
+                        class="btn"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        GitHub ↗
+
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- DATA AUTOMATION -->
+
+            <article class="card project-card"
+                id="automation"
+                data-category="research software">
+
+                <span class="category">
+                    SURE 2025
+                </span>
+
+                <h3>Research Data Integration & Automation</h3>
+
+                <p>
+                    Developed a Python tool to consolidate academic
+                    publication records from ACM, IEEE, Springer,
+                    and Web of Science.
+                </p>
+
+                <p>
+                    Automated dataset merging, duplicate removal,
+                    and data cleaning to support systematic
+                    literature reviews.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Automation</span>
+                    <span class="tech-tag">Data Cleaning</span>
+
+                </div>
+
+                <a href="https://github.com/meherajkhatri/Data_Sort_SURE_Project"
+                    class="btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    GitHub ↗
+
+                </a>
+
+            </article>
+
+            <!-- RENT AND ROAM -->
+
+            <article class="card project-card"
+                id="rent-roam"
+                data-category="software">
+
+                <span class="category">
+                    FULL-STACK DEVELOPMENT
+                </span>
+
+                <h3>Rent & Roam Car Rental Services</h3>
+
+                <ul>
+
+                    <li>
+                        Developed a full-stack car rental platform
+                        following Shneiderman's Eight Golden Rules
+                        of Interface Design.
+                    </li>
+
+                    <li>
+                        Implemented dynamic search functionality
+                        using AJAX.
+                    </li>
+
+                    <li>
+                        Designed a PostgreSQL database for user
+                        accounts, inventory, and reservations.
+                    </li>
+
+                    <li>
+                        Developed purchase and reservation interfaces
+                        with cost calculation and calendar validation.
+                    </li>
+
+                    <li>
+                        Implemented authentication and session
+                        management using Flask.
+                    </li>
+
+                </ul>
+
+                <div class="tags">
+
+                    <span class="tech-tag">Flask</span>
+                    <span class="tech-tag">PostgreSQL</span>
+                    <span class="tech-tag">AJAX</span>
+                    <span class="tech-tag">JavaScript</span>
+
+                </div>
+
+                <a href="https://github.com/CRB112/HICProject"
+                    class="btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    GitHub ↗
+
+                </a>
+
+            </article>
+
+            <!-- DATABASE -->
+
+            <article class="card project-card"
+                id="database"
+                data-category="software">
+
+                <span class="category">
+                    DATABASE ENGINEERING
+                </span>
+
+                <h3>University Database Management System</h3>
+
+                <ul>
+
+                    <li>
+                        Designed a relational database normalized
+                        to third normal form for registration
+                        and grading operations.
+                    </li>
+
+                    <li>
+                        Implemented role-based access control
+                        for administrators, instructors, and students.
+                    </li>
+
+                    <li>
+                        Developed SQL triggers and constraints
+                        to maintain data integrity.
+                    </li>
+
+                    <li>
+                        Generated analytical reports covering
+                        enrollment and GPA trends.
+                    </li>
+
+                </ul>
+
+                <div class="tags">
+
+                    <span class="tech-tag">SQL</span>
+                    <span class="tech-tag">Database Design</span>
+                    <span class="tech-tag">3NF</span>
+                    <span class="tech-tag">RBAC</span>
+
+                </div>
+
+                <a href="https://github.com/CRB112/DatabaseProject"
+                    class="btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    GitHub ↗
+
+                </a>
+
+            </article>
+
+            <!-- BANKER'S ALGORITHM -->
+
+            <article class="card project-card"
+                id="bankers"
+                data-category="systems software">
+
+                <span class="category">
+                    OPERATING SYSTEMS
+                </span>
+
+                <h3>Banker's Algorithm Simulation</h3>
+
+                <p>
+                    Developed a C++ simulator that evaluates
+                    resource allocation and demand matrices
+                    to determine system safety and identify
+                    safe execution sequences.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tech-tag">C++</span>
+                    <span class="tech-tag">Operating Systems</span>
+                    <span class="tech-tag">Algorithms</span>
+
+                </div>
+
+                <a href="https://github.com/meherajkhatri/OS_BankersAlgorithm_Project"
+                    class="btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    GitHub ↗
+
+                </a>
+
+            </article>
+
+            <!-- PROGRAMMING LANGUAGES -->
+
+            <article class="card project-card"
+                id="programming-languages"
+                data-category="software">
+
+                <span class="category">
+                    PROGRAMMING LANGUAGES
+                </span>
+
+                <h3>For-Loop Syntactic Sugar</h3>
+
+                <p>
+                    Implemented for-loop syntactic sugar as part
+                    of a programming language development project,
+                    exploring language design and control-flow
+                    representation.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Programming Languages</span>
+
+                </div>
+
+                <a href="https://github.com/meherajkhatri/Str_Prog_Lang_Project"
+                    class="btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    GitHub ↗
+
+                </a>
+
+            </article>
+
         </section>
+
+        <section class="contact-footer">
+
+            <h2>Explore more of my work.</h2>
+
+            <div class="contact-links">
+
+                <a href="https://github.com/meherajkhatri"
+                    class="btn btn-primary"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    GitHub Profile ↗
+
+                </a>
+
+                <a href="mailto:mkhatri5@kent.edu" class="btn">
+                    Contact Me
+                </a>
+
+            </div>
+
+        </section>
+
     </main>
-    <footer>© 2026 Meheraj Khatri | All Rights Reserved</footer>
+
+    <footer>
+        © <span class="year">2026</span> Meheraj Khatri
+    </footer>
+
 </body>
+
 </html>
